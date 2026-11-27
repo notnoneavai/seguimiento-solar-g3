@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "author": "Grupo 3",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "oeste1",
+      "top": -190,
+      "left": -255,
+      "attrs": {
+        "lux": "550"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "este1",
+      "top": -130,
+      "left": -255,
+      "attrs": {
+        "lux": "650"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "oeste2",
+      "top": -70,
+      "left": -255,
+      "attrs": {
+        "lux": "550"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "este2",
+      "top": -10,
+      "left": -255,
+      "attrs": {
+        "lux": "650"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "movil",
+      "top": 130,
+      "left": -205,
+      "attrs": {
+        "value": "725"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "fijo",
+      "top": 225,
+      "left": -205,
+      "attrs": {
+        "value": "430"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": -90,
+      "left": 225,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "oeste1:AO",
+      "esp:34",
+      "green",
+      []
+    ],
+    [
+      "oeste1:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "oeste1:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "este1:AO",
+      "esp:35",
+      "green",
+      []
+    ],
+    [
+      "este1:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "este1:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "oeste2:AO",
+      "esp:VP",
+      "green",
+      []
+    ],
+    [
+      "oeste2:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "oeste2:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "este2:AO",
+      "esp:VN",
+      "green",
+      []
+    ],
+    [
+      "este2:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "este2:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "movil:SIG",
+      "esp:32",
+      "orange",
+      []
+    ],
+    [
+      "movil:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "movil:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "fijo:SIG",
+      "esp:33",
+      "orange",
+      []
+    ],
+    [
+      "fijo:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "fijo:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "servo:PWM",
+      "esp:18",
+      "green",
+      []
+    ],
+    [
+      "servo:V+",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "servo:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      ""
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      ""
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always"
+  },
+  "dependencies": {}
+}
